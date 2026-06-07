@@ -1,0 +1,769 @@
+{
+  "base_done": true,
+  "completed": [
+    {
+      "step": 1,
+      "name": "ORIGEN",
+      "output": "01_ORIGEN.csv",
+      "column": "ORIGEN",
+      "mapping": {
+        "1": "USMER",
+        "2": "FUERA DE USMER",
+        "99": "NO ESPECIFICADO"
+      },
+      "date": "2026-06-04",
+      "duration_s": 3.2,
+      "rows_total": 443837,
+      "rows_replaced": 443837,
+      "value_counts": {
+        "1": 156252,
+        "2": 287585
+      },
+      "unexpected": [],
+      "catalog_not_in_data": [
+        "99"
+      ]
+    },
+    {
+      "step": 2,
+      "name": "SECTOR",
+      "output": "02_SECTOR.csv",
+      "column": "SECTOR",
+      "mapping": {
+        "1": "CRUZ ROJA",
+        "2": "DIF",
+        "3": "ESTATAL",
+        "4": "IMSS",
+        "5": "IMSS-BIENESTAR",
+        "6": "ISSSTE",
+        "7": "MUNICIPAL",
+        "8": "PEMEX",
+        "9": "PRIVADA",
+        "10": "SEDENA",
+        "11": "SEMAR",
+        "12": "SSA",
+        "13": "UNIVERSITARIO",
+        "14": "CIJ",
+        "15": "IMSS Bienestar OPD",
+        "99": "NO ESPECIFICADO"
+      },
+      "date": "2026-06-04",
+      "duration_s": 3.3,
+      "rows_total": 443837,
+      "rows_replaced": 443837,
+      "value_counts": {
+        "12": 176231,
+        "4": 241647,
+        "6": 18400,
+        "9": 6725,
+        "10": 240,
+        "8": 206,
+        "3": 126,
+        "5": 77,
+        "11": 39,
+        "13": 28,
+        "7": 11,
+        "1": 9,
+        "2": 2,
+        "15": 96
+      },
+      "unexpected": [],
+      "catalog_not_in_data": [
+        "14",
+        "99"
+      ]
+    },
+    {
+      "step": 3,
+      "name": "SEXO",
+      "output": "03_SEXO.csv",
+      "column": "SEXO",
+      "mapping": {
+        "1": "MUJER",
+        "2": "HOMBRE",
+        "99": "NO ESPECIFICADO"
+      },
+      "date": "2026-06-05",
+      "duration_s": 3.9,
+      "rows_total": 443837,
+      "rows_replaced": 443837,
+      "value_counts": {
+        "1": 247523,
+        "2": 196314
+      },
+      "unexpected": [],
+      "catalog_not_in_data": [
+        "99"
+      ]
+    },
+    {
+      "step": 4,
+      "name": "TIPO_PACIENTE",
+      "output": "04_TIPO_PACIENTE.csv",
+      "column": "TIPO_PACIENTE",
+      "mapping": {
+        "1": "AMBULATORIO",
+        "2": "HOSPITALIZADO",
+        "99": "NO ESPECIFICADO"
+      },
+      "date": "2026-06-05",
+      "duration_s": 4.0,
+      "rows_total": 443837,
+      "rows_replaced": 443837,
+      "value_counts": {
+        "1": 401321,
+        "2": 42516
+      },
+      "unexpected": [],
+      "catalog_not_in_data": [
+        "99"
+      ]
+    },
+    {
+      "step": 5,
+      "name": "SI_NO",
+      "output": "05_SI_NO.csv",
+      "columns": [
+        "INTUBADO",
+        "NEUMONIA",
+        "EMBARAZO",
+        "HABLA_LENGUA_INDIG",
+        "INDIGENA",
+        "DIABETES",
+        "EPOC",
+        "ASMA",
+        "INMUSUPR",
+        "HIPERTENSION",
+        "OTRA_COM",
+        "CARDIOVASCULAR",
+        "OBESIDAD",
+        "RENAL_CRONICA",
+        "TABAQUISMO",
+        "OTRO_CASO",
+        "TOMA_MUESTRA_LAB",
+        "TOMA_MUESTRA_ANTIGENO",
+        "MIGRANTE",
+        "UCI"
+      ],
+      "mapping": {
+        "1": "SI",
+        "2": "NO",
+        "97": "NO APLICA",
+        "98": "SE IGNORA",
+        "99": "NO ESPECIFICADO"
+      },
+      "date": "2026-06-05",
+      "duration_s": 6.4,
+      "rows_total": 443837,
+      "rows_replaced": 8876740,
+      "col_value_counts": {
+        "INTUBADO": {
+          "97": 401321,
+          "2": 38566,
+          "1": 3711,
+          "99": 239
+        },
+        "NEUMONIA": {
+          "2": 418387,
+          "1": 24459,
+          "99": 991
+        },
+        "EMBARAZO": {
+          "2": 240816,
+          "97": 196314,
+          "1": 5534,
+          "98": 1173
+        },
+        "HABLA_LENGUA_INDIG": {
+          "2": 435846,
+          "99": 6909,
+          "1": 1082
+        },
+        "INDIGENA": {
+          "2": 436017,
+          "99": 6414,
+          "1": 1406
+        },
+        "DIABETES": {
+          "2": 407427,
+          "1": 35933,
+          "98": 477
+        },
+        "EPOC": {
+          "2": 440275,
+          "1": 3145,
+          "98": 417
+        },
+        "ASMA": {
+          "2": 437032,
+          "1": 6385,
+          "98": 420
+        },
+        "INMUSUPR": {
+          "2": 439990,
+          "1": 3435,
+          "98": 412
+        },
+        "HIPERTENSION": {
+          "2": 393492,
+          "1": 49931,
+          "98": 414
+        },
+        "OTRA_COM": {
+          "2": 436366,
+          "1": 6564,
+          "98": 907
+        },
+        "CARDIOVASCULAR": {
+          "2": 438725,
+          "1": 4691,
+          "98": 421
+        },
+        "OBESIDAD": {
+          "2": 399742,
+          "1": 43753,
+          "98": 342
+        },
+        "RENAL_CRONICA": {
+          "2": 437745,
+          "1": 5673,
+          "98": 419
+        },
+        "TABAQUISMO": {
+          "2": 415088,
+          "1": 28320,
+          "98": 429
+        },
+        "OTRO_CASO": {
+          "2": 300277,
+          "1": 137502,
+          "99": 6058
+        },
+        "TOMA_MUESTRA_LAB": {
+          "1": 203258,
+          "2": 240579
+        },
+        "TOMA_MUESTRA_ANTIGENO": {
+          "2": 170155,
+          "1": 273682
+        },
+        "MIGRANTE": {
+          "99": 442564,
+          "2": 995,
+          "1": 278
+        },
+        "UCI": {
+          "97": 401321,
+          "2": 41090,
+          "1": 1187,
+          "99": 239
+        }
+      },
+      "unexpected": [],
+      "catalog_not_in_data": []
+    },
+    {
+      "step": 6,
+      "name": "NACIONALIDAD",
+      "output": "06_NACIONALIDAD.csv",
+      "column": "NACIONALIDAD",
+      "mapping": {
+        "1": "MEXICANA",
+        "2": "EXTRANJERA",
+        "99": "NO ESPECIFICADO"
+      },
+      "date": "2026-06-05",
+      "duration_s": 3.8,
+      "rows_total": 443837,
+      "rows_replaced": 443837,
+      "value_counts": {
+        "1": 442004,
+        "2": 1833
+      },
+      "unexpected": [],
+      "catalog_not_in_data": [
+        "99"
+      ]
+    },
+    {
+      "step": 7,
+      "name": "RESULTADO_LAB",
+      "output": "07_RESULTADO_LAB.csv",
+      "column": "RESULTADO_LAB",
+      "mapping": {
+        "1": "POSITIVO A SARS-COV-2",
+        "2": "NO POSITIVO A SARS-COV-2",
+        "3": "RESULTADO PENDIENTE",
+        "4": "RESULTADO NO ADECUADO",
+        "97": "NO APLICA (CASO SIN MUESTRA)"
+      },
+      "date": "2026-06-05",
+      "duration_s": 4.0,
+      "rows_total": 443837,
+      "rows_replaced": 426487,
+      "value_counts": {
+        "1": 80427,
+        "2": 101054,
+        "97": 239083,
+        "4": 5923,
+        "NA": 16695,
+        "": 655
+      },
+      "unexpected": [
+        "",
+        "NA"
+      ],
+      "catalog_not_in_data": [
+        "3"
+      ],
+      "notes": "Los valores sin mapeo no son códigos numéricos del catálogo. \"NA\" (16,695 registros) fue introducido por el pipeline propio (paso2_normalizar_archivos.py): son los registros de 2024–2026 donde RESULTADO_LAB fue desactivada estructuralmente y reemplazada por RESULTADO_PCR. La cadena vacía \"\" (655 registros) proviene del CSV fuente original de la SSA (FINAL_CSV/COVID19MEXICO_entidad22_final.csv), presente antes de cualquier transformación del pipeline; no fue introducida por el usuario."
+    },
+    {
+      "step": 8,
+      "name": "RESULTADO_PCR",
+      "output": "08_RESULTADO_PCR.csv",
+      "column": "RESULTADO_PCR",
+      "mapping": {
+        "1": "INFLUENZA AH1N1 PMD",
+        "2": "INFLUENZA A H1",
+        "3": "INFLUENZA A H3",
+        "4": "INFLUENZA B",
+        "5": "NEGATIVO",
+        "6": "MUESTRA NO ADECUADA",
+        "7": "ADENOVIRUS",
+        "8": "PARAINFLUENZA 1",
+        "9": "PARAINFLUENZA 2",
+        "10": "PARAINFLUENZA 3",
+        "11": "VIRUS SINCICIAL RESPIRATORIO",
+        "13": "INFLUENZA A NO SUBTIPIFICADA",
+        "14": "INFLUENZA A H5",
+        "17": "MUESTRA RECHAZADA",
+        "20": "VIRUS SINCICIAL RESPIRATORIO A",
+        "21": "VIRUS SINCICIAL RESPIRATORIO B",
+        "22": "CORONA 229E",
+        "23": "CORONA OC43",
+        "24": "CORONA SARS",
+        "25": "CORONA NL63",
+        "26": "CORONA HKU1",
+        "27": "MUESTRA QUE NO AMPLIFICO",
+        "28": "ENTEROV//RHINOVIRUS",
+        "29": "METAPNEUMOVIRUS",
+        "30": "MUESTRA SIN AISLAMIENTO",
+        "32": "PARAINFLUENZA 4",
+        "33": "MUESTRA SIN CELULAS",
+        "34": "SARS-CoV-2",
+        "35": "MERS-CoV",
+        "36": "SARS-CoV",
+        "37": "BOCAVIRUS",
+        "41": "MUESTRA NO RECIBIDA",
+        "997": "NO APLICA (CASO SIN MUESTRA)",
+        "998": "SIN COINFECCIÓN",
+        "999": "PENDIENTE"
+      },
+      "date": "2026-06-05",
+      "duration_s": 4.1,
+      "rows_total": 443837,
+      "rows_replaced": 17350,
+      "value_counts": {
+        "NA": 421662,
+        "5": 11074,
+        "": 4825,
+        "34": 1871,
+        "997": 1496,
+        "3": 942,
+        "1": 718,
+        "4": 461,
+        "999": 226,
+        "17": 162,
+        "28": 146,
+        "10": 47,
+        "13": 43,
+        "11": 39,
+        "29": 30,
+        "20": 23,
+        "7": 16,
+        "21": 13,
+        "37": 10,
+        "25": 9,
+        "23": 6,
+        "22": 5,
+        "26": 4,
+        "8": 3,
+        "9": 2,
+        "32": 2,
+        "2": 1,
+        "6": 1
+      },
+      "unexpected": [
+        "",
+        "NA"
+      ],
+      "catalog_not_in_data": [
+        "14",
+        "24",
+        "27",
+        "30",
+        "33",
+        "35",
+        "36",
+        "41",
+        "998"
+      ],
+      "notes": "Los valores sin mapeo no son códigos numéricos del catálogo. \"NA\" (421,662 registros) fue introducido por el pipeline propio (paso2_normalizar_archivos.py): son los registros de 2020–2023 donde RESULTADO_PCR no existía en los archivos legacy y fue rellenada con \"NA\" al construir el esquema canónico de 43 columnas — patrón espejo de RESULTADO_LAB (que tiene NA en 2024–2026). La cadena vacía \"\" (4,825 registros) proviene del CSV fuente original de la SSA (FINAL_CSV/COVID19MEXICO_entidad22_final.csv), presente antes de cualquier transformación del pipeline; no fue introducida por el usuario."
+    },
+    {
+      "step": 9,
+      "name": "RESULTADO_ANTIGENO",
+      "output": "09_RESULTADO_ANTIGENO.csv",
+      "column": "RESULTADO_ANTIGENO",
+      "mapping": {
+        "1": "POSITIVO A SARS-COV-2",
+        "2": "NEGATIVO A SARS-COV-2",
+        "97": "NO APLICA (CASO SIN MUESTRA)"
+      },
+      "date": "2026-06-05",
+      "duration_s": 4.3,
+      "rows_total": 443837,
+      "rows_replaced": 443837,
+      "value_counts": {
+        "97": 170155,
+        "2": 148543,
+        "1": 125139
+      },
+      "unexpected": [],
+      "catalog_not_in_data": []
+    },
+    {
+      "step": 10,
+      "name": "CLASIFICACION_FINAL_COVID",
+      "output": "10_CLASIFICACION_FINAL_COVID.csv",
+      "column": "CLASIFICACION_FINAL_COVID",
+      "mapping": {
+        "1": "CASO DE COVID-19 CONFIRMADO POR ASOCIACIÓN CLÍNICA EPIDEMIOLÓGICA",
+        "2": "CASO DE COVID-19 CONFIRMADO POR COMITÉ DE DICTAMINACIÓN",
+        "3": "CASO DE SARS-COV-2 CONFIRMADO",
+        "4": "INVÁLIDO POR LABORATORIO",
+        "5": "NO REALIZADO POR LABORATORIO",
+        "6": "CASO SOSPECHOSO",
+        "7": "NEGATIVO A SARS-COV-2"
+      },
+      "date": "2026-06-05",
+      "duration_s": 4.4,
+      "rows_total": 443837,
+      "rows_replaced": 443837,
+      "value_counts": {
+        "3": 201815,
+        "7": 227111,
+        "6": 9297,
+        "5": 2433,
+        "1": 2988,
+        "2": 106,
+        "4": 87
+      },
+      "unexpected": [],
+      "catalog_not_in_data": [],
+      "notes": "El Excel contiene dobles espacios en las claves 2 (\"COMITÉ DE  DICTAMINACIÓN\") y 3 (\"SARS-COV-2  CONFIRMADO\"). Se usaron los valores proporcionados por el usuario con espacio simple."
+    },
+    {
+      "step": 11,
+      "name": "CLASIFICACION_FINAL_FLU",
+      "output": "11_CLASIFICACION_FINAL_FLU.csv",
+      "column": "CLASIFICACION_FINAL_FLU",
+      "mapping": {
+        "3": "CASO DE INFLUENZA CONFIRMADO",
+        "4": "INVÁLIDO POR LABORATORIO",
+        "5": "NO REALIZADO POR LABORATORIO",
+        "6": "CASO SOSPECHOSO",
+        "7": "NEGATIVO A INFLUENZA"
+      },
+      "date": "2026-06-05",
+      "duration_s": 4.5,
+      "rows_total": 443837,
+      "rows_replaced": 17350,
+      "value_counts": {
+        "NA": 421662,
+        "7": 13285,
+        "": 4825,
+        "3": 2180,
+        "6": 1722,
+        "5": 162,
+        "4": 1
+      },
+      "unexpected": [
+        "",
+        "NA"
+      ],
+      "catalog_not_in_data": [],
+      "notes": "Los valores sin mapeo no son códigos numéricos del catálogo. \"NA\" (421,662 registros) fue introducido por el pipeline propio (paso2_normalizar_archivos.py): son los registros de 2020–2023 donde esta columna no existía en los archivos legacy — mismo patrón que RESULTADO_PCR. La cadena vacía \"\" (4,825 registros) proviene del CSV fuente original de la SSA; no fue introducida por el usuario."
+    },
+    {
+      "step": 12,
+      "name": "ENTIDADES",
+      "output": "12_ENTIDADES.csv",
+      "columns": [
+        "ENTIDAD_UM",
+        "ENTIDAD_NAC",
+        "ENTIDAD_RES"
+      ],
+      "mapping": {
+        "01": "AGUASCALIENTES",
+        "02": "BAJA CALIFORNIA",
+        "03": "BAJA CALIFORNIA SUR",
+        "04": "CAMPECHE",
+        "05": "COAHUILA DE ZARAGOZA",
+        "06": "COLIMA",
+        "07": "CHIAPAS",
+        "08": "CHIHUAHUA",
+        "09": "CIUDAD DE MÉXICO",
+        "10": "DURANGO",
+        "11": "GUANAJUATO",
+        "12": "GUERRERO",
+        "13": "HIDALGO",
+        "14": "JALISCO",
+        "15": "MÉXICO",
+        "16": "MICHOACÁN DE OCAMPO",
+        "17": "MORELOS",
+        "18": "NAYARIT",
+        "19": "NUEVO LEÓN",
+        "20": "OAXACA",
+        "21": "PUEBLA",
+        "22": "QUERÉTARO",
+        "23": "QUINTANA ROO",
+        "24": "SAN LUIS POTOSÍ",
+        "25": "SINALOA",
+        "26": "SONORA",
+        "27": "TABASCO",
+        "28": "TAMAULIPAS",
+        "29": "TLAXCALA",
+        "30": "VERACRUZ DE IGNACIO DE LA LLAVE",
+        "31": "YUCATÁN",
+        "32": "ZACATECAS",
+        "36": "ESTADOS UNIDOS MEXICANOS",
+        "97": "NO APLICA",
+        "98": "SE IGNORA",
+        "99": "NO ESPECIFICADO"
+      },
+      "date": "2026-06-05",
+      "duration_s": 5.0,
+      "rows_total": 443837,
+      "rows_replaced": 1331511,
+      "col_value_counts": {
+        "ENTIDAD_UM": {
+          "22": 414911,
+          "09": 12676,
+          "11": 5205,
+          "15": 2143,
+          "21": 571,
+          "24": 1967,
+          "19": 693,
+          "13": 1053,
+          "16": 335,
+          "28": 474,
+          "14": 429,
+          "02": 490,
+          "23": 429,
+          "01": 160,
+          "03": 352,
+          "05": 155,
+          "30": 190,
+          "26": 101,
+          "08": 101,
+          "18": 133,
+          "31": 58,
+          "32": 111,
+          "10": 68,
+          "06": 126,
+          "27": 115,
+          "12": 108,
+          "17": 263,
+          "04": 47,
+          "29": 85,
+          "25": 166,
+          "07": 43,
+          "20": 79
+        },
+        "ENTIDAD_NAC": {
+          "22": 290883,
+          "09": 46588,
+          "15": 23888,
+          "11": 17227,
+          "30": 10522,
+          "16": 8153,
+          "13": 7408,
+          "12": 5841,
+          "21": 4091,
+          "24": 3544,
+          "14": 2629,
+          "28": 2680,
+          "99": 1834,
+          "20": 3010,
+          "17": 2304,
+          "07": 2293,
+          "25": 795,
+          "05": 942,
+          "08": 799,
+          "27": 1526,
+          "19": 987,
+          "10": 802,
+          "29": 1015,
+          "32": 663,
+          "26": 491,
+          "18": 511,
+          "01": 507,
+          "02": 408,
+          "31": 258,
+          "06": 337,
+          "23": 389,
+          "04": 291,
+          "03": 221
+        },
+        "ENTIDAD_RES": {
+          "22": 417269,
+          "09": 7634,
+          "11": 6779,
+          "15": 3629,
+          "24": 1126,
+          "19": 698,
+          "13": 1610,
+          "28": 463,
+          "14": 502,
+          "02": 510,
+          "03": 349,
+          "23": 482,
+          "16": 451,
+          "21": 308,
+          "01": 166,
+          "05": 162,
+          "26": 95,
+          "30": 209,
+          "18": 137,
+          "08": 100,
+          "10": 70,
+          "31": 61,
+          "27": 97,
+          "12": 149,
+          "32": 96,
+          "06": 124,
+          "17": 227,
+          "29": 88,
+          "07": 66,
+          "25": 65,
+          "04": 33,
+          "20": 82
+        }
+      },
+      "unexpected": [],
+      "catalog_not_in_data": [
+        "36",
+        "97",
+        "98"
+      ]
+    },
+    {
+      "step": 13,
+      "name": "MUNICIPIO_RES",
+      "output": "13_MUNICIPIO_RES.csv",
+      "mapping": {
+        "001": "AMEALCO DE BONFIL",
+        "002": "PINAL DE AMOLES",
+        "003": "ARROYO SECO",
+        "004": "CADEREYTA DE MONTES",
+        "005": "COLÓN",
+        "006": "CORREGIDORA",
+        "007": "EZEQUIEL MONTES",
+        "008": "HUIMILPAN",
+        "009": "JALPAN DE SERRA",
+        "010": "LANDA DE MATAMOROS",
+        "011": "EL MARQUÉS",
+        "012": "PEDRO ESCOBEDO",
+        "013": "PEÑAMILLER",
+        "014": "QUERÉTARO",
+        "015": "SAN JOAQUÍN",
+        "016": "SAN JUAN DEL RÍO",
+        "017": "TEQUISQUIAPAN",
+        "018": "TOLIMÁN",
+        "999": "NO ESPECIFICADO"
+      },
+      "date": "2026-06-05",
+      "duration_s": 5.2,
+      "rows_total": 443837,
+      "rows_replaced": 417269,
+      "unexpected": [],
+      "catalog_not_in_data": [],
+      "condition": {
+        "column": "ENTIDAD_RES",
+        "equals": "QUERÉTARO"
+      },
+      "rows_conditioned": 417269,
+      "column": "MUNICIPIO_RES",
+      "value_counts": {
+        "014": 283493,
+        "016": 43035,
+        "006": 24272,
+        "011": 21685,
+        "009": 5204,
+        "012": 11176,
+        "004": 6288,
+        "017": 4767,
+        "005": 3630,
+        "007": 2494,
+        "001": 2968,
+        "002": 1196,
+        "008": 1384,
+        "018": 1618,
+        "010": 999,
+        "003": 1242,
+        "013": 905,
+        "015": 911,
+        "999": 2
+      }
+    },
+    {
+      "step": 14,
+      "name": "MUNICIPIO_RES_COMPLETO",
+      "type": "compound",
+      "output": "14_MUNICIPIO_RES_COMPLETO.csv",
+      "date": "2026-06-06",
+      "duration_s": 4.9,
+      "rows_total": 443837,
+      "rows_replaced": 26568,
+      "column": "MUNICIPIO_RES",
+      "key_column": "ENTIDAD_RES",
+      "entity_counts": {
+        "CIUDAD DE MÉXICO": 7634,
+        "GUANAJUATO": 6779,
+        "MÉXICO": 3629,
+        "SAN LUIS POTOSÍ": 1126,
+        "NUEVO LEÓN": 698,
+        "HIDALGO": 1610,
+        "TAMAULIPAS": 463,
+        "JALISCO": 502,
+        "BAJA CALIFORNIA": 510,
+        "BAJA CALIFORNIA SUR": 349,
+        "QUINTANA ROO": 482,
+        "MICHOACÁN DE OCAMPO": 451,
+        "PUEBLA": 308,
+        "AGUASCALIENTES": 166,
+        "COAHUILA DE ZARAGOZA": 162,
+        "SONORA": 95,
+        "VERACRUZ DE IGNACIO DE LA LLAVE": 209,
+        "NAYARIT": 137,
+        "CHIHUAHUA": 100,
+        "DURANGO": 70,
+        "YUCATÁN": 61,
+        "TABASCO": 97,
+        "GUERRERO": 149,
+        "ZACATECAS": 96,
+        "COLIMA": 124,
+        "MORELOS": 227,
+        "TLAXCALA": 88,
+        "CHIAPAS": 66,
+        "SINALOA": 65,
+        "CAMPECHE": 33,
+        "OAXACA": 82
+      },
+      "unexpected": [],
+      "catalog_not_in_data": []
+    }
+  ]
+}

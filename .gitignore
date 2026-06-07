@@ -1,0 +1,20 @@
+.venv
+.vscode
+
+# Datos generados por el pipeline (CSV pesados, reproducibles con los scripts)
+CSV_ORIGINALES/
+CSV_NORMALIZADOS/
+CSV_LIMPIOS/
+CSV_DEDUPLICADOS/
+CSV_FILTRADOS_nac_res_22/
+CSV_FILTRADOS_um_22/
+CSV_FORANEOS/
+CSVs_FINAL_nac_res_22/
+CSVs_FINAL_um_22/
+MY_CSVs/
+FINAL_CSV/*.csv
+producto1/*.csv
+sequence/*.csv
+
+# Archivos de bloqueo de LibreOffice/OpenOffice
+.~lock.*#
