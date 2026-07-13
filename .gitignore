@@ -21,3 +21,8 @@ sequence/*.csv
 
 remedial/
 
+
+# producto2 — datasets pesados y reproducibles con los scripts (no se suben)
+producto2/**/*.csv
+producto2/**/*.parquet
+producto2/**/*.arff
